@@ -1,6 +1,6 @@
 # Simple Trade Tester
 
-This project is a comprehensive demonstration of a test automation framework for a mock trading system. It is designed to showcase the skills required for a Business Domain Test Engineer, including functional, performance, and regulatory testing, as well as advanced techniques like data-driven testing.
+This project is a comprehensive demonstration of a test automation framework for a mock trading system. It is designed to showcase functional, performance, and regulatory testing, as well as advanced techniques like data-driven testing.
 
 ## Key Features & Testing Concepts Demonstrated
 
